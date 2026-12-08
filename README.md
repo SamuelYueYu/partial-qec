@@ -68,4 +68,4 @@ Sampled-optimizer results (the SPSA learned-state comparisons and the tuned-step
 
 ## Citing
 
-See `CITATION.cff` inside the archive. The DOI, license, and journal reference have not been assigned yet.
+See `CITATION.cff` inside the archive. The archive is deposited on Zenodo under DOI [10.5281/zenodo.24983892](https://doi.org/10.5281/zenodo.24983892); the link resolves once that record is published. The license and journal reference have not been assigned yet.
