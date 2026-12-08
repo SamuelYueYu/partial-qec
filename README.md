@@ -2,12 +2,13 @@
 
 Simulation code and data for a two-qubit H2 case study of the NISQ-to-early-fault-tolerant transition: how encoding in the [[5,1,3]] code, concatenation depth, and probabilistic error cancellation (PEC) change (i) the energy a fixed VQE circuit returns and (ii) the parameters an optimizer finds.
 
-Accompanies the manuscript “Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H2 Case Study of the NISQ-to-Early-Fault-Tolerant Transition” (Y. Gan, Y. Li, Y. Yu, J. Cheng, G. Li, Z. Wu, Z. Zimborás, V. S. Batista, J. Liu).
+Accompanies the manuscript “Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H2 Case Study of the NISQ-to-Early-Fault-Tolerant Transition” (Y. Gan, Y. Li, Y. Yu, J. Cheng, G. Li, Z. Wu, Z. Zimborás, V. S. Batista, J. Liu). The manuscript itself is in this repository as [`Partial_Quantum_Error_Correction_h2.pdf`](Partial_Quantum_Error_Correction_h2.pdf).
 
 ## Contents
 
 | File | What it is |
 | --- | --- |
+| `Partial_Quantum_Error_Correction_h2.pdf` | The manuscript itself: 24 pages, dated 8 December 2026. |
 | `reproduce_vqe_logical_encoding.ipynb` | Main notebook. Regenerates every figure and table of the study. |
 | `crosscheck_reduction_gate_level.ipynb` | Independent notebook. Validates the logical reduction the main notebook relies on against a literal 19-qubit gate-level simulation. |
 | `pqec_h2_archive.zip` | Frozen archive: both notebooks, the `FULL`-profile figures and tables, frozen parameters, raw evaluation records, checkpoints, and `SHA256SUMS.txt`. |
