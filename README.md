@@ -66,6 +66,14 @@ To skip the expensive blocks, copy the checkpoints from `data/raw_checkpoints_pi
 
 Sampled-optimizer results (the SPSA learned-state comparisons and the tuned-step controls) depend on the random-number stream and can differ slightly between numerical environments. The exact-moment results (protection ladder, sensitivities, cross-check) are deterministic.
 
+## License
+
+- **Code** (the two notebooks, `reproduce_vqe_logical_encoding.ipynb` and `crosscheck_reduction_gate_level.ipynb`): MIT License, see [`LICENSE`](LICENSE).
+- **Data, figures, and tables** (the CSV, JSON, and figure files in `pqec_h2_archive.zip`): Creative Commons Attribution 4.0 International (CC BY 4.0), see [`LICENSE-data`](LICENSE-data).
+- **Manuscript** (`Partial_Quantum_Error_Correction_h2.pdf`): not covered by either license. All rights are reserved by its authors pending publication.
+
+The archive's own `README.md` and `CITATION.cff` still carry a license placeholder from before this repository existed; the terms above apply.
+
 ## Citing
 
-See `CITATION.cff` inside the archive. The archive is deposited on Zenodo under DOI [10.5281/zenodo.24983892](https://doi.org/10.5281/zenodo.24983892); the link resolves once that record is published. The license and journal reference have not been assigned yet.
+See `CITATION.cff` inside the archive. The archive is deposited on Zenodo under DOI [10.5281/zenodo.24983892](https://doi.org/10.5281/zenodo.24983892); the link resolves once that record is published. The journal reference has not been assigned yet.
